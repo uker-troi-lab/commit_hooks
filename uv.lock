@@ -252,7 +252,7 @@ wheels = [
 
 [[package]]
 name = "commit-hooks"
-version = "0.4.21"
+version = "0.4.22"
 source = { editable = "." }
 dependencies = [
     { name = "argparse" },
